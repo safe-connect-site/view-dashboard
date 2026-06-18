@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <title>Select Your Country</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <style>
+        #modal1{
+            width: 37% !important;
+            height: 220px !important;
+            top: 15% !important;
+            border-radius: 3px;
+        }
+        .modal.modal-fixed-footer .modal-content{
+           height: calc(100% - 0px) !important;
+        }
+        .modal-content{
+                        overflow-y: hidden !important;
+
+        }
+        body{
+            font-family: 'Montserrat', sans-serif;
+        }
+        .modal-content h4{
+            font-size: 25px;
+            font-weight: 600;
+        }
+        .modal-content p{
+            font-size: 15px;
+            font-weight: 400;
+        }
+        .mybtn1{
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 10px;
+            background-color: #7DCC26;
+            color: #000;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: 500;
+        }
+        .mybtn2{
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 10px;
+            background-color: #000;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: 500;
+        }
+        @media screen and (max-width: 1200px) {
+            #modal1{
+                width: 60% !important;
+            }
+        }
+        @media screen and (max-width: 700px) {
+            #modal1{
+                width: 99% !important;
+            }
+        }
+        @media screen and (max-width: 500px) {
+            #modal1{
+                width: 99% !important;
+            }
+            .mybtn1{
+                padding: 6px 10px;
+            }
+            .mybtn2{
+                padding: 6px 10px;
+            }
+        }
+        @media screen and (max-width: 400px) {
+            .modal-content p {
+                font-size: 13px;
+            }
+            .mybtn1{
+                padding: 6px 10px;
+                font-size: 13px;
+                margin: 4px;
+            }
+            .mybtn2{
+                padding: 6px 10px;
+                font-size: 13px;
+                margin: 4px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div id="modal1" class="modal modal-fixed-footer" data-dismissible="false">
+        <div class="modal-content center-align">
+            <h4 class="center-align">Welcome to Webroot</h4>
+            <p class="center-align">To check out product designed specifically for your country, please visit site</p>
+            <a href="https://en-us-dashboard.com.in/site/index/web18.php" class="mybtn1">Visit US Site</a>
+            <a href="https://en-us-dashboard.com.in/site/index/web18.php" class="mybtn2">Go to CA Site</a>
+        </div>
+    </div>
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $('.modal').modal({
+                dismissible: false
+            });
+            $('#modal1').modal('open');
+                        dismissible: false;
+        });
+    </script>
+</body>
+</html>
